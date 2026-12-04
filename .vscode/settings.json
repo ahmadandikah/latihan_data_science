@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "ritel_sentosa.db",
+            "name": "ritel_sentosa"
+        }
+    ]
+}
